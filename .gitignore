@@ -1,0 +1,37 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Editors, OS, credentials
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# Keep folder documentation, not generated data / artifacts
+/data/raw/*
+!/data/raw/README.md
+/data/processed/*
+!/data/processed/README.md
+/data/demo/*
+!/data/demo/README.md
+!/data/demo/companies.template.csv
+/artifacts/*
+!/artifacts/README.md
+/reports/*
+!/reports/README.md
+
+# Reproducible environment lock files should be committed once tested.

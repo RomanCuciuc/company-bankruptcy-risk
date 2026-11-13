@@ -1,0 +1,60 @@
+# Initial shared configuration; no processing is implemented yet.
+# Paths are relative to the repository root.
+[project]
+name = "Company Bankruptcy Risk"
+course = "CS 542 ML"
+horizon_years = 1
+schema_version = 2
+random_seed = 42
+
+[data]
+source_url = "https://archive.ics.uci.edu/dataset/365/polish+companies+bankruptcy+data"
+download_url = "https://archive.ics.uci.edu/static/public/365/polish%2Bcompanies%2Bbankruptcy%2Bdata.zip"
+archive_member = "5year.arff"
+raw_file = "data/raw/5year.arff"
+processed_dir = "data/processed"
+target_source_column = "class"
+target_column = "bankrupt"
+expected_raw_rows = 5910
+expected_raw_positive_rows = 410
+
+[features]
+# Canonical registry used by contracts.py; do not duplicate feature arrays.
+registry_file = "config/features.json"
+
+[split]
+# Initial proposed proportions; agree and freeze before the first experiment.
+train_fraction = 0.60
+validation_fraction = 0.20
+test_fraction = 0.20
+stratify_target = true
+keep_duplicate_feature_profiles_together = true
+
+[preprocessing]
+imputation = "training_median"
+scaling = "training_standardization"
+
+[model]
+method = "binary_logistic_regression"
+loss = "binary_log_loss"
+regularization = "none"
+class_weight = "none"
+feature_interactions = false
+model_dir = "artifacts/model"
+
+[decision]
+# Intentionally unresolved: agree on the criterion before tuning the threshold.
+selection_criterion = "TO_BE_AGREED"
+threshold_file = "artifacts/threshold.json"
+warning_comparison = "greater_than_or_equal"
+
+[evaluation]
+metrics = ["precision", "recall", "confusion_matrix", "log_loss"]
+output_dir = "reports/evaluation"
+undefined_precision = "null_with_explanation"
+
+[report]
+companies_file = "data/demo/companies.csv"
+output_pdf = "reports/analysis.pdf"
+planned_demo_companies = 5
+language = "English"

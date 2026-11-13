@@ -1,0 +1,8 @@
+# Approved future runtime dependencies. No packages installed by the scaffold.
+# Pin a tested environment in requirements.lock.txt before recorded experiments.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+reportlab

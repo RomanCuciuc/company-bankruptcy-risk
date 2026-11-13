@@ -1,0 +1,417 @@
+{
+  "schema_version": 2,
+  "feature_count": 50,
+  "source_url": "https://archive.ics.uci.edu/dataset/365/polish+companies+bankruptcy+data",
+  "archive_member": "5year.arff",
+  "selection_basis": "Fixed source-definition and project-scope selection; no outcome-based ranking or performance claim.",
+  "features": [
+    {
+      "source_column": "Attr1",
+      "name": "net_profit_to_assets",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "Net profit / total assets"
+    },
+    {
+      "source_column": "Attr2",
+      "name": "total_liabilities_to_assets",
+      "group": "leverage",
+      "unit": "ratio",
+      "definition": "Total liabilities / total assets"
+    },
+    {
+      "source_column": "Attr4",
+      "name": "current_ratio",
+      "group": "liquidity",
+      "unit": "ratio",
+      "definition": "Current assets / short-term liabilities"
+    },
+    {
+      "source_column": "Attr6",
+      "name": "retained_earnings_to_assets",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "Retained earnings / total assets"
+    },
+    {
+      "source_column": "Attr3",
+      "name": "working_capital_to_assets",
+      "group": "liquidity",
+      "unit": "ratio",
+      "definition": "Working capital / total assets"
+    },
+    {
+      "source_column": "Attr5",
+      "name": "net_liquid_resources_expense_days",
+      "group": "liquidity",
+      "unit": "source_scaled_ratio",
+      "definition": "365 * (cash + short-term securities + receivables - short-term liabilities) / (operating expenses - depreciation)"
+    },
+    {
+      "source_column": "Attr7",
+      "name": "ebit_to_assets",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "EBIT / total assets"
+    },
+    {
+      "source_column": "Attr8",
+      "name": "book_equity_to_liabilities",
+      "group": "leverage",
+      "unit": "ratio",
+      "definition": "Book value of equity / total liabilities"
+    },
+    {
+      "source_column": "Attr9",
+      "name": "sales_to_assets",
+      "group": "efficiency",
+      "unit": "ratio",
+      "definition": "Sales / total assets"
+    },
+    {
+      "source_column": "Attr11",
+      "name": "adjusted_gross_profit_to_assets",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "(Gross profit + extraordinary items + financial expenses) / total assets"
+    },
+    {
+      "source_column": "Attr12",
+      "name": "gross_profit_to_short_term_liabilities",
+      "group": "coverage",
+      "unit": "ratio",
+      "definition": "Gross profit / short-term liabilities"
+    },
+    {
+      "source_column": "Attr13",
+      "name": "gross_profit_depreciation_to_sales",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "(Gross profit + depreciation) / sales"
+    },
+    {
+      "source_column": "Attr16",
+      "name": "gross_profit_depreciation_to_liabilities",
+      "group": "coverage",
+      "unit": "ratio",
+      "definition": "(Gross profit + depreciation) / total liabilities"
+    },
+    {
+      "source_column": "Attr19",
+      "name": "gross_profit_to_sales",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "Gross profit / sales"
+    },
+    {
+      "source_column": "Attr20",
+      "name": "inventory_to_sales_days",
+      "group": "efficiency",
+      "unit": "days",
+      "definition": "365 * inventory / sales"
+    },
+    {
+      "source_column": "Attr21",
+      "name": "year_over_year_sales_ratio",
+      "group": "growth",
+      "unit": "ratio",
+      "definition": "Sales in year n / sales in year n-1"
+    },
+    {
+      "source_column": "Attr22",
+      "name": "operating_profit_to_assets",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "Profit on operating activities / total assets"
+    },
+    {
+      "source_column": "Attr23",
+      "name": "net_profit_to_sales",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "Net profit / sales"
+    },
+    {
+      "source_column": "Attr24",
+      "name": "three_year_gross_profit_to_assets",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "Gross profit in 3 years / total assets"
+    },
+    {
+      "source_column": "Attr25",
+      "name": "equity_less_share_capital_to_assets",
+      "group": "leverage",
+      "unit": "ratio",
+      "definition": "(Equity - share capital) / total assets"
+    },
+    {
+      "source_column": "Attr26",
+      "name": "net_profit_depreciation_to_liabilities",
+      "group": "coverage",
+      "unit": "ratio",
+      "definition": "(Net profit + depreciation) / total liabilities"
+    },
+    {
+      "source_column": "Attr28",
+      "name": "working_capital_to_fixed_assets",
+      "group": "liquidity",
+      "unit": "ratio",
+      "definition": "Working capital / fixed assets"
+    },
+    {
+      "source_column": "Attr29",
+      "name": "log_total_assets",
+      "group": "size",
+      "unit": "log_source_assets",
+      "definition": "Logarithm of total assets (base and currency not specified by UCI)"
+    },
+    {
+      "source_column": "Attr30",
+      "name": "liabilities_less_cash_to_sales",
+      "group": "leverage",
+      "unit": "ratio",
+      "definition": "(Total liabilities - cash) / sales"
+    },
+    {
+      "source_column": "Attr31",
+      "name": "gross_profit_interest_to_sales",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "(Gross profit + interest) / sales"
+    },
+    {
+      "source_column": "Attr32",
+      "name": "current_liabilities_to_cost_days",
+      "group": "efficiency",
+      "unit": "days",
+      "definition": "365 * current liabilities / cost of products sold"
+    },
+    {
+      "source_column": "Attr33",
+      "name": "operating_expenses_to_short_term_liabilities",
+      "group": "coverage",
+      "unit": "ratio",
+      "definition": "Operating expenses / short-term liabilities"
+    },
+    {
+      "source_column": "Attr34",
+      "name": "operating_expenses_to_liabilities",
+      "group": "coverage",
+      "unit": "ratio",
+      "definition": "Operating expenses / total liabilities"
+    },
+    {
+      "source_column": "Attr35",
+      "name": "sales_profit_to_assets",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "Profit on sales / total assets"
+    },
+    {
+      "source_column": "Attr36",
+      "name": "total_sales_to_assets",
+      "group": "efficiency",
+      "unit": "ratio",
+      "definition": "Total sales / total assets"
+    },
+    {
+      "source_column": "Attr38",
+      "name": "constant_capital_to_assets",
+      "group": "leverage",
+      "unit": "ratio",
+      "definition": "Constant capital / total assets"
+    },
+    {
+      "source_column": "Attr39",
+      "name": "sales_profit_to_sales",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "Profit on sales / sales"
+    },
+    {
+      "source_column": "Attr40",
+      "name": "cash_like_current_ratio",
+      "group": "liquidity",
+      "unit": "ratio",
+      "definition": "(Current assets - inventory - receivables) / short-term liabilities"
+    },
+    {
+      "source_column": "Attr41",
+      "name": "liabilities_to_scaled_operating_surplus",
+      "group": "coverage",
+      "unit": "source_scaled_ratio",
+      "definition": "Total liabilities / ((profit on operating activities + depreciation) * (12 / 365))"
+    },
+    {
+      "source_column": "Attr42",
+      "name": "operating_profit_to_sales",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "Profit on operating activities / sales"
+    },
+    {
+      "source_column": "Attr44",
+      "name": "receivables_to_sales_days",
+      "group": "efficiency",
+      "unit": "days",
+      "definition": "365 * receivables / sales"
+    },
+    {
+      "source_column": "Attr45",
+      "name": "net_profit_to_inventory",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "Net profit / inventory"
+    },
+    {
+      "source_column": "Attr46",
+      "name": "quick_ratio",
+      "group": "liquidity",
+      "unit": "ratio",
+      "definition": "(Current assets - inventory) / short-term liabilities"
+    },
+    {
+      "source_column": "Attr47",
+      "name": "inventory_to_cost_days",
+      "group": "efficiency",
+      "unit": "days",
+      "definition": "365 * inventory / cost of products sold"
+    },
+    {
+      "source_column": "Attr50",
+      "name": "current_assets_to_liabilities",
+      "group": "liquidity",
+      "unit": "ratio",
+      "definition": "Current assets / total liabilities"
+    },
+    {
+      "source_column": "Attr51",
+      "name": "short_term_liabilities_to_assets",
+      "group": "leverage",
+      "unit": "ratio",
+      "definition": "Short-term liabilities / total assets"
+    },
+    {
+      "source_column": "Attr53",
+      "name": "equity_to_fixed_assets",
+      "group": "leverage",
+      "unit": "ratio",
+      "definition": "Equity / fixed assets"
+    },
+    {
+      "source_column": "Attr54",
+      "name": "constant_capital_to_fixed_assets",
+      "group": "leverage",
+      "unit": "ratio",
+      "definition": "Constant capital / fixed assets"
+    },
+    {
+      "source_column": "Attr56",
+      "name": "sales_less_cost_to_sales",
+      "group": "profitability",
+      "unit": "ratio",
+      "definition": "(Sales - cost of products sold) / sales"
+    },
+    {
+      "source_column": "Attr57",
+      "name": "net_quick_assets_to_adjusted_sales",
+      "group": "liquidity",
+      "unit": "ratio",
+      "definition": "(Current assets - inventory - short-term liabilities) / (sales - gross profit - depreciation)"
+    },
+    {
+      "source_column": "Attr58",
+      "name": "total_costs_to_total_sales",
+      "group": "efficiency",
+      "unit": "ratio",
+      "definition": "Total costs / total sales"
+    },
+    {
+      "source_column": "Attr59",
+      "name": "long_term_liabilities_to_equity",
+      "group": "leverage",
+      "unit": "ratio",
+      "definition": "Long-term liabilities / equity"
+    },
+    {
+      "source_column": "Attr61",
+      "name": "sales_to_receivables",
+      "group": "efficiency",
+      "unit": "ratio",
+      "definition": "Sales / receivables"
+    },
+    {
+      "source_column": "Attr62",
+      "name": "short_term_liabilities_to_sales_days",
+      "group": "efficiency",
+      "unit": "days",
+      "definition": "365 * short-term liabilities / sales"
+    },
+    {
+      "source_column": "Attr64",
+      "name": "sales_to_fixed_assets",
+      "group": "efficiency",
+      "unit": "ratio",
+      "definition": "Sales / fixed assets"
+    }
+  ],
+  "excluded": [
+    {
+      "source_column": "Attr10",
+      "reason": "Equity/assets overlaps the balance-sheet leverage information in Attr2; avoid the potential complement relation."
+    },
+    {
+      "source_column": "Attr14",
+      "reason": "Gross profit plus interest/assets overlaps the EBIT/assets concept retained as Attr7."
+    },
+    {
+      "source_column": "Attr15",
+      "reason": "The documented expression is 365 divided by retained Attr16, where defined."
+    },
+    {
+      "source_column": "Attr17",
+      "reason": "Reciprocal of retained Attr2, where defined."
+    },
+    {
+      "source_column": "Attr18",
+      "reason": "Gross profit/assets overlaps retained profit/assets measures; omit this additional variant to meet the 50-input scope."
+    },
+    {
+      "source_column": "Attr27",
+      "reason": "Operating profit/financial expenses adds an expense denominator that can be zero or small; retain broader operating-profit and debt-coverage measures."
+    },
+    {
+      "source_column": "Attr37",
+      "reason": "Quick assets/long-term liabilities adds a denominator that can be zero without long-term debt; retain Attr46 and Attr59 for these aspects."
+    },
+    {
+      "source_column": "Attr43",
+      "reason": "Combined receivables and inventory days overlaps the retained Attr44 and Attr20 components."
+    },
+    {
+      "source_column": "Attr48",
+      "reason": "UCI labels this EBITDA but describes operating profit minus depreciation; exclude this ambiguous definition rather than silently correct it."
+    },
+    {
+      "source_column": "Attr49",
+      "reason": "Same EBITDA-versus-minus-depreciation ambiguity as Attr48."
+    },
+    {
+      "source_column": "Attr52",
+      "reason": "Short-term liabilities/cost days closely overlaps current liabilities/cost days retained as Attr32."
+    },
+    {
+      "source_column": "Attr55",
+      "reason": "Absolute working capital lacks currency/scale context; keep normalized measures Attr3 and Attr28."
+    },
+    {
+      "source_column": "Attr60",
+      "reason": "Sales/inventory is the reciprocal transformation 365/Attr20, where defined."
+    },
+    {
+      "source_column": "Attr63",
+      "reason": "Sales/short-term liabilities is the reciprocal transformation 365/Attr62, where defined."
+    }
+  ]
+}

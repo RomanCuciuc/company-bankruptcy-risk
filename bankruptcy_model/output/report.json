@@ -1,0 +1,46 @@
+{
+  "diagnostics": {
+    "converged": true,
+    "iterations": 6,
+    "training_log_loss": 0.18286261816959548,
+    "rank": 5,
+    "columns": 5,
+    "condition_number": 2.3014106163603505,
+    "vif": {
+      "Attr1": 1.2416710827302813,
+      "Attr2": 1.76696112020337,
+      "Attr4": 1.260458050198703,
+      "Attr6": 1.4284248033833076
+    }
+  },
+  "threshold": 0.07340723716294435,
+  "validation_metrics": {
+    "confusion_matrix": {
+      "tn": 6781,
+      "fp": 584,
+      "fn": 265,
+      "tp": 110
+    },
+    "precision": 0.1585014409221902,
+    "recall": 0.29333333333333333,
+    "f1": 0.205799812909261,
+    "log_loss": 0.1808995764747202
+  },
+  "test_metrics": {
+    "confusion_matrix": {
+      "tn": 13951,
+      "fp": 1192,
+      "fn": 578,
+      "tp": 192
+    },
+    "precision": 0.13872832369942195,
+    "recall": 0.24935064935064935,
+    "f1": 0.17827298050139276,
+    "log_loss": 0.18372294314429502
+  },
+  "checks": {
+    "saved_loaded_identical": true,
+    "contributions_add_up": true,
+    "probability_is_logistic_of_score": true
+  }
+}

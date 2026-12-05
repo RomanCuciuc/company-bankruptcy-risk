@@ -15,7 +15,11 @@ import pandas as pd
 # ---------------------------------------------------------------- settings
 DATA = "data"
 OUT = "output"
-FEATURES = ["Attr1", "Attr2", "Attr4", "Attr6"]   # profitability, debt burden, liquidity, retained earnings
+FEATURES = ["Attr35", "Attr38", "Attr48", "Attr13", "Attr55", "Attr41", "Attr58", "Attr15",
+            "Attr33", "Attr26", "Attr39", "Attr31", "Attr1", "Attr57", "Attr32", "Attr44",
+            "Attr54", "Attr46", "Attr50", "Attr5", "Attr64", "Attr45", "Attr9", "Attr36",
+            "Attr34", "Attr25", "Attr6", "Attr20", "Attr47", "Attr3", "Attr59", "Attr21",
+            "Attr29", "Attr27", "Attr2", "Attr60", "Attr37", "Attr12", "Attr24", "Attr42"]   # profitability, debt burden, liquidity, retained earnings
 TARGET = "class"                                   # 1 = bankrupt
 CAP = (1, 99)                                      # cap inputs at these training percentiles
 

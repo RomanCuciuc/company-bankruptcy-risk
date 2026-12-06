@@ -21,17 +21,14 @@ Thumbs.db
 .env.*
 !.env.example
 
-# Keep folder documentation, not generated data / artifacts
-/data/raw/*
-!/data/raw/README.md
-/data/processed/*
-!/data/processed/README.md
-/data/demo/*
-!/data/demo/README.md
-!/data/demo/companies.template.csv
-/artifacts/*
-!/artifacts/README.md
+# Generated outputs and optional extra demo inputs
 /reports/*
-!/reports/README.md
+/data/demo/*
+!/data/demo/companies.csv
+!/data/demo/companies.provenance.json
+!/data/demo/companies.template.csv
 
 # Reproducible environment lock files should be committed once tested.
+
+# Disposable development checks, rendering previews and caches
+/.dev_artifacts/

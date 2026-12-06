@@ -1,0 +1,43 @@
+{
+  "validation_metrics": {
+    "tn": 964,
+    "fp": 15,
+    "fn": 25,
+    "tp": 48,
+    "precision": 0.7619047619047619,
+    "recall": 0.6575342465753424,
+    "f1": 0.7058823529411765,
+    "log_loss": 0.12530283646986345,
+    "brier_score": 0.03281402619294317
+  },
+  "test_metrics": {
+    "tn": 1990,
+    "fp": 24,
+    "fn": 58,
+    "tp": 93,
+    "precision": 0.7948717948717948,
+    "recall": 0.6158940397350994,
+    "f1": 0.6940298507462687,
+    "log_loss": 0.11469029682037733,
+    "brier_score": 0.030012002302041766
+  },
+  "horizon_years": 1,
+  "n_trees": 68,
+  "threshold": 0.32950495961001686,
+  "rows": {
+    "train": 2633,
+    "val": 1052,
+    "test": 2165
+  },
+  "constant_baseline_test": {
+    "probability": 0.06988226357766807,
+    "brier_score": 0.0648814782913965,
+    "log_loss": 0.25298146707107955
+  },
+  "checks": {
+    "saved_loaded_match": true,
+    "contributions_match_probability": true,
+    "original_and_backup_unchanged": true
+  },
+  "evaluation_note": "No test-based tuning in this run; these test rows were already scored in earlier mixed-horizon experiments."
+}

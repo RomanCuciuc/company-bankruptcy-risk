@@ -1,8 +1,9 @@
-# Approved future runtime dependencies. No packages installed by the scaffold.
-# Pin a tested environment in requirements.lock.txt before recorded experiments.
+# Runtime dependencies. Tested Windows / Python 3.14 environment: requirements.lock.txt.
 numpy
 pandas
 scipy
 scikit-learn
 matplotlib
 reportlab
+
+xgboost==3.4.1

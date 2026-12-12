@@ -8,14 +8,14 @@ if not exist ".venv\Scripts\python.exe" (
     if /I not "%~1"=="--no-pause" pause
     exit /b 1
 )
-".venv\Scripts\python.exe" -B main.py analyze --overwrite
+".venv\Scripts\python.exe" -B scripts\train_one_year.py --report
 set "RUN_RESULT=%ERRORLEVEL%"
 if "%RUN_RESULT%"=="0" (
     echo.
-    echo Predictions saved to: %CD%\reports\company_predictions.csv
+    echo PDF saved to: %CD%\reports\analysis.pdf
 ) else (
     echo.
-    echo Analysis failed. See the message above.
+    echo Training or report generation failed. See the message above.
 )
 if /I not "%~1"=="--no-pause" pause
 exit /b %RUN_RESULT%

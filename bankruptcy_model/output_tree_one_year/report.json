@@ -36,8 +36,7 @@
   },
   "checks": {
     "saved_loaded_match": true,
-    "contributions_match_probability": true,
-    "original_and_backup_unchanged": true
+    "contributions_match_probability": true
   },
   "evaluation_note": "No test-based tuning in this run; these test rows were already scored in earlier mixed-horizon experiments."
 }

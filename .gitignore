@@ -26,9 +26,11 @@ Thumbs.db
 /data/demo/*
 !/data/demo/companies.csv
 !/data/demo/companies.provenance.json
-!/data/demo/companies.template.csv
 
 # Reproducible environment lock files should be committed once tested.
 
 # Disposable development checks, rendering previews and caches
 /.dev_artifacts/
+
+# Local historical model versions
+/bankruptcy_model/model_history/

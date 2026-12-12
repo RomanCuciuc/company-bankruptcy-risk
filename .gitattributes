@@ -8,3 +8,7 @@
 *.pkl binary
 *.png binary
 *.pptx binary
+
+*.sh text eol=lf
+*.command text eol=lf
+*.bat text eol=crlf
